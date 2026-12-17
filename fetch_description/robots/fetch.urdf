@@ -520,9 +520,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/fingertip.stl" />
 </geometry>
-<material name="White_tip">
-<color rgba="0.8 0.8 0.8 1"/>
-<texture filename="package://leap_description/meshes/visual/white.png"/>
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -649,9 +648,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/fingertip.stl" />
 </geometry>
-<material name="White_tip">
-<color rgba="0.8 0.8 0.8 1"/>
-<texture filename="package://leap_description/meshes/visual/white.png"/>
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -778,9 +776,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/fingertip.stl" />
 </geometry>
-<material name="White_tip">
-<color rgba="0.8 0.8 0.8 1"/>
-<texture filename="package://leap_description/meshes/visual/white.png"/>
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -907,9 +904,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/thumb_fingertip.stl" />
 </geometry>
-<material name="White_tip">
-<color rgba="0.8 0.8 0.8 1"/>
-<texture filename="package://leap_description/meshes/visual/white.png"/>
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
