@@ -428,9 +428,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/palm_lower_fetch.stl" />
 </geometry>
-<material name="palm_lower_material">
-<!-- RViz display RGB (sRGB-encoded); original linear RGBA: 0.107 0.105 0.117 1.0. -->
-<color rgba="0.360747 0.357491 0.376516 1.0" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -452,8 +451,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/mcp_joint.stl" />
 </geometry>
-<material name="mcp_joint_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -475,8 +474,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/pip.stl" />
 </geometry>
-<material name="pip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -498,8 +497,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/dip.stl" />
 </geometry>
-<material name="dip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -521,9 +520,9 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/fingertip.stl" />
 </geometry>
-<material name="fingertip_material">
-<!-- RViz display RGB (sRGB-encoded); original linear RGBA: 0.000 0.220 0.534 1.0. -->
-<color rgba="0.000000 0.506386 0.757322 1.0" />
+<material name="White_tip">
+<color rgba="0.8 0.8 0.8 1"/>
+<texture filename="package://leap_description/meshes/visual/white.png"/>
 </material>
 </visual>
 <collision>
@@ -544,36 +543,36 @@
 <parent link="mcp_joint" />
 <child link="pip" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-1.047" upper="1.047" />
+<limit effort="0.15" velocity="1.0" lower="-1.047" upper="1.047" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_1" type="revolute">
 <origin xyz="-0.0070952496528625457958 0.023057756134899472233 -0.01872240357846021927" rpy="1.5707963267948950037 1.5707963267948945596 0" />
 <parent link="palm_lower" />
 <child link="mcp_joint" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.314" upper="2.23" />
+<limit effort="0.15" velocity="1.0" lower="-0.314" upper="2.23" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_2" type="revolute">
 <origin xyz="0.01499999999999996822 0.014299999999999904801 -0.012999999999999824196" rpy="1.5707963267948958919 -1.570796326794896336 0" />
 <parent link="pip" />
 <child link="dip" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.506" upper="1.885" />
+<limit effort="0.15" velocity="1.0" lower="-0.506" upper="1.885" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_3" type="revolute">
 <origin xyz="-4.0880582495572692636e-09 -0.036100004210367367397 0.00020000000000007858714" rpy="4.5935029425113685044e-17 -2.8730071914463794583e-16 4.4395481053923607589e-32" />
 <parent link="dip" />
 <child link="fingertip" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.366" upper="2.042" />
+<limit effort="0.15" velocity="1.0" lower="-0.366" upper="2.042" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <link name="mcp_joint_2">
 <visual>
@@ -581,8 +580,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/mcp_joint.stl" />
 </geometry>
-<material name="mcp_joint_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -604,8 +603,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/pip.stl" />
 </geometry>
-<material name="pip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -627,8 +626,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/dip.stl" />
 </geometry>
-<material name="dip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -650,9 +649,9 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/fingertip.stl" />
 </geometry>
-<material name="fingertip_material">
-<!-- RViz display RGB (sRGB-encoded); original linear RGBA: 0.000 0.220 0.534 1.0. -->
-<color rgba="0.000000 0.506386 0.757322 1.0" />
+<material name="White_tip">
+<color rgba="0.8 0.8 0.8 1"/>
+<texture filename="package://leap_description/meshes/visual/white.png"/>
 </material>
 </visual>
 <collision>
@@ -673,36 +672,36 @@
 <parent link="mcp_joint_2" />
 <child link="pip_2" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-1.047" upper="1.047" />
+<limit effort="0.15" velocity="1.0" lower="-1.047" upper="1.047" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_5" type="revolute">
 <origin xyz="-0.0070952496528625388569 -0.022392243865100525113 -0.018722403578460229678" rpy="1.570796326794896558 1.570796326794896558 0" />
 <parent link="palm_lower" />
 <child link="mcp_joint_2" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.314" upper="2.23" />
+<limit effort="0.15" velocity="1.0" lower="-0.314" upper="2.23" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_6" type="revolute">
 <origin xyz="0.014999999999999975159 0.014300000000000000211 -0.013000000000000018485" rpy="1.5707963267948958919 -1.570796326794896336 0" />
 <parent link="pip_2" />
 <child link="dip_2" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.506" upper="1.885" />
+<limit effort="0.15" velocity="1.0" lower="-0.506" upper="1.885" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_7" type="revolute">
 <origin xyz="1.0061396160665481148e-16 -0.036099999999999854428 0.00020000000000007858714" rpy="4.5935029425113654229e-17 -2.8730071914463794583e-16 1.4408183216511868558e-31" />
 <parent link="dip_2" />
 <child link="fingertip_2" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.366" upper="2.042" />
+<limit effort="0.15" velocity="1.0" lower="-0.366" upper="2.042" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <link name="mcp_joint_3">
 <visual>
@@ -710,8 +709,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/mcp_joint.stl" />
 </geometry>
-<material name="mcp_joint_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -733,8 +732,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/pip.stl" />
 </geometry>
-<material name="pip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -756,8 +755,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/dip.stl" />
 </geometry>
-<material name="dip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -779,9 +778,9 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/fingertip.stl" />
 </geometry>
-<material name="fingertip_material">
-<!-- RViz display RGB (sRGB-encoded); original linear RGBA: 0.000 0.220 0.534 1.0. -->
-<color rgba="0.000000 0.506386 0.757322 1.0" />
+<material name="White_tip">
+<color rgba="0.8 0.8 0.8 1"/>
+<texture filename="package://leap_description/meshes/visual/white.png"/>
 </material>
 </visual>
 <collision>
@@ -802,36 +801,36 @@
 <parent link="mcp_joint_3" />
 <child link="pip_3" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-1.047" upper="1.047" />
+<limit effort="0.15" velocity="1.0" lower="-1.047" upper="1.047" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_9" type="revolute">
 <origin xyz="-0.0070952454426398371343 -0.067842243865100515521 -0.018722407666402932774" rpy="1.5707963267948950037 1.5707963267948945596 0" />
 <parent link="palm_lower" />
 <child link="mcp_joint_3" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.314" upper="2.23" />
+<limit effort="0.15" velocity="1.0" lower="-0.314" upper="2.23" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_10" type="revolute">
 <origin xyz="0.014999999999999971689 0.014299999999999951639 -0.012999999999999959505" rpy="1.5707963267948958919 -1.570796326794896336 0" />
 <parent link="pip_3" />
 <child link="dip_3" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.506" upper="1.885" />
+<limit effort="0.15" velocity="1.0" lower="-0.506" upper="1.885" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_11" type="revolute">
 <origin xyz="9.7144514654701197287e-17 -0.036099999999999868305 0.00020000000000007511769" rpy="4.5935029425113685044e-17 -2.8730071914463799514e-16 1.5565411607615035382e-32" />
 <parent link="dip_3" />
 <child link="fingertip_3" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.366" upper="2.042" />
+<limit effort="0.15" velocity="1.0" lower="-0.366" upper="2.042" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <link name="pip_4">
 <visual>
@@ -839,8 +838,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/pip.stl" />
 </geometry>
-<material name="pip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -862,8 +861,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/thumb_pip.stl" />
 </geometry>
-<material name="thumb_pip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -885,8 +884,8 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/thumb_dip.stl" />
 </geometry>
-<material name="thumb_dip_material">
-<color rgba="1 1 1 1" />
+<material name="black_metal">
+<color rgba="0.023153 0.023153 0.023153 1"/>
 </material>
 </visual>
 <collision>
@@ -908,9 +907,9 @@
 <geometry>
 <mesh filename="package://leap_description/meshes/thumb_fingertip.stl" />
 </geometry>
-<material name="thumb_fingertip_material">
-<!-- RViz display RGB (sRGB-encoded); original linear RGBA: 0.000 0.220 0.534 1.0. -->
-<color rgba="0.000000 0.506386 0.757322 1.0" />
+<material name="White_tip">
+<color rgba="0.8 0.8 0.8 1"/>
+<texture filename="package://leap_description/meshes/visual/white.png"/>
 </material>
 </visual>
 <collision>
@@ -931,36 +930,36 @@
 <parent link="palm_lower" />
 <child link="pip_4" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.349" upper="2.094" />
+<limit effort="0.15" velocity="1.0" lower="-0.349" upper="2.094" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_13" type="revolute">
 <origin xyz="-2.7755575615628913511e-17 0.014300000000000005415 -0.013000000000000011546" rpy="1.5707963267948958919 -1.570796326794896336 0" />
 <parent link="pip_4" />
 <child link="thumb_pip" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-0.47" upper="2.443" />
+<limit effort="0.15" velocity="1.0" lower="-0.47" upper="2.443" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_14" type="revolute">
 <origin xyz="0 0.014499999999999966041 -0.017000000000000053263" rpy="-1.570796326794896558 1.6050198443300131245e-46 -1.9721522630516624601e-31" />
 <parent link="thumb_pip" />
 <child link="thumb_dip" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-1.20" upper="1.90" />
+<limit effort="0.15" velocity="1.0" lower="-1.20" upper="1.90" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 <joint name="joint_15" type="revolute">
 <origin xyz="-1.249000902703301108e-16 0.046599999999999863753 0.00019999999999997710581" rpy="1.5063958491491781023e-44 5.4234187233935260503e-31 3.141592653589793116" />
 <parent link="thumb_dip" />
 <child link="thumb_fingertip" />
 <axis xyz="0 0 -1" />
-<limit effort="0.95" velocity="8.48" lower="-1.34" upper="1.88" />
+<limit effort="0.15" velocity="1.0" lower="-1.34" upper="1.88" />
 <joint_properties friction="0.0" />
-<dynamics damping="0.05" friction="0.01" /></joint>
+<dynamics damping="0.0" friction="0.01" /></joint>
 
 
   <link name="bellows_link">
